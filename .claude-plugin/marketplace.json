@@ -1,0 +1,15 @@
+{
+  "name": "nessshon-plugins",
+  "owner": {
+    "name": "nessshon"
+  },
+  "plugins": [
+    {
+      "name": "toncenter",
+      "source": {
+        "source": "github",
+        "repo": "nessshon/toncenter"
+      }
+    }
+  ]
+}
