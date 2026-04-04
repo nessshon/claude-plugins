@@ -10,6 +10,13 @@
         "source": "github",
         "repo": "nessshon/toncenter"
       }
+    },
+    {
+      "name": "tonapi",
+      "source": {
+        "source": "github",
+        "repo": "nessshon/tonapi"
+      }
     }
   ]
 }
